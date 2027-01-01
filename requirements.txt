@@ -1,1 +1,1 @@
-# No dependencies beyond benchmark/requirements-t4.txt
+transformers==5.15.1
